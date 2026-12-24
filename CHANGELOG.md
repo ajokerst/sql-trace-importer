@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- A damaged event no longer stops the import with an error. It is kept, its unreadable columns stay empty, and a warning names the event.
+
 ## 1.0.0 - 2026-12-23 - First public version
 
 Checked against SQL Server's own reading of the same files. That turned up these problems, all fixed:

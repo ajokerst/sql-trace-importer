@@ -53,6 +53,18 @@ try {
     $cut = New-Object byte[] ($bytes.Length - 400); [Array]::Copy($bytes, $cut, $cut.Length)
     $script:messages = @(); $part = Read-TraceFile (Save 'cut.trc' $cut)
     Check 'a cut-off file gives its whole events and a warning' ($part.Count -gt 100 -and $part.Count -lt $rows.Count -and "$script:messages" -match 'ends in the middle')
+    # Damage inside the 100th event: a column length that is far too large, one that is slightly too large, and an impossible date.
+    $at = [int][BitConverter]::ToUInt16($bytes, 2); $seen = 0
+    while ($true) { if ([BitConverter]::ToUInt16($bytes, $at + 3) -lt 1000) { $seen++; if ($seen -eq 100) { break } }; $at += 9 + [BitConverter]::ToUInt32($bytes, $at + 5) }
+    foreach ($length in ([byte[]](255, 255, 255, 255, 255)), ([byte[]](255, 232, 3, 0, 0))) {
+        $broken = [byte[]]$bytes.Clone(); $length.CopyTo($broken, $at + 11)
+        $script:messages = @(); $part = Read-TraceFile (Save 'broken.trc' $broken)
+        Check "an event with column length $length is kept and reported" ($part.Count -eq $rows.Count -and "$script:messages" -match 'event 100 is damaged' -and $script:messages.Count -eq 1)
+    }
+    $j = $at + 9; while ([BitConverter]::ToUInt16($bytes, $j) -ne 14) { $j += 3 + $bytes[$j + 2] }
+    $broken = [byte[]]$bytes.Clone(); $broken[$j + 5] = 13
+    $script:messages = @(); $part = Read-TraceFile (Save 'broken.trc' $broken)
+    Check 'an impossible date is left empty and reported' ($part.Count -eq $rows.Count -and -not $part[99].ContainsKey(14) -and "$script:messages" -match 'event 100 is damaged')
     Check 'another kind of file is refused' ((Get-Message { Read-TraceFile (Save 'text.trc' ([Text.Encoding]::ASCII.GetBytes('hello ' * 200))) }) -match 'not a SQL Server trace')
     Check 'an empty file is refused' ((Get-Message { Read-TraceFile (Save 'empty.trc' ([byte[]]@())) }) -match 'not a SQL Server trace')
 

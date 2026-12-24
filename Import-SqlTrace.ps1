@@ -466,11 +466,17 @@ function Read-TraceFile {
 
         $row = @{ '__EventClass' = $class; '__SourceFile' = $fileName }
         $repeated = @()
+        $damaged = $false
         while ($j + 3 -le $end) {
             $id = [int][BitConverter]::ToUInt16($b, $j)
             $len = [int]$b[$j + 2]; $j += 3
-            if ($len -eq 0xFF) { $len = [int][BitConverter]::ToUInt32($b, $j); $j += 4 }
-            if ($len -lt 0 -or $j + $len -gt $end) { break }
+            if ($len -eq 0xFF) {
+                if ($j + 4 -gt $end) { $damaged = $true; break }
+                $long = [BitConverter]::ToUInt32($b, $j); $j += 4
+                if ($long -gt $end - $j) { $damaged = $true; break }
+                $len = [int]$long
+            }
+            if ($j + $len -gt $end) { $damaged = $true; break }
             if ($id -eq $script:RepeatedColumns) { $repeated = for ($k = $j; $k -lt $j + $len; $k += 2) { [int][BitConverter]::ToUInt16($b, $k) } }
             elseif ($columns.ContainsKey($id)) {
                 switch ($columns[$id].Kind) {
@@ -484,7 +490,8 @@ function Read-TraceFile {
                     }
                     'dt' {
                         if ($len -eq 16 -and $b[$j + 2]) {
-                            $row[$id] = [datetime]::new([BitConverter]::ToUInt16($b, $j), $b[$j + 2], $b[$j + 6], $b[$j + 8], $b[$j + 10], $b[$j + 12], [BitConverter]::ToUInt16($b, $j + 14))
+                            try { $row[$id] = [datetime]::new([BitConverter]::ToUInt16($b, $j), $b[$j + 2], $b[$j + 6], $b[$j + 8], $b[$j + 10], $b[$j + 12], [BitConverter]::ToUInt16($b, $j + 14)) }
+                            catch { $damaged = $true }
                         }
                         break
                     }
@@ -497,6 +504,8 @@ function Read-TraceFile {
             }
             $j += $len
         }
+
+        if ($damaged) { Write-Log "  $fileName, event $($rows.Count + 1) is damaged. Some of its columns are empty." 'Yellow' }
 
         if ($row.ContainsKey(12)) {
             $last = $sessions[$row[12]]
