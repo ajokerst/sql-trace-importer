@@ -1,0 +1,1382 @@
+[
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.620",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bigint',@p=9007199254740993"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.620",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bigint',@p=9007199254740993"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bigint',@p=-5"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bigint',@p=-5"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p int',@p=-42"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p int',@p=-42"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smallint',@p=-3"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smallint',@p=-3"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p tinyint',@p=200"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.623",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p tinyint',@p=200"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.627",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bit',@p=1"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.627",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bit',@p=1"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.627",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bit',@p=0"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.627",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p bit',@p=0"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(9,4)',@p=12345.6789"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(9,4)',@p=12345.6789"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(1,1)',@p=-0.5"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(1,1)',@p=-0.5"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(1,0)',@p=7"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p decimal(1,0)',@p=7"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p money',@p=1234.5678"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.650",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p money',@p=1234.5678"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p money',@p=-1.0000"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p money',@p=-1.0000"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smallmoney',@p=12.5000"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smallmoney',@p=12.5000"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p float',@p=0.1000000000000000055511151231257827021181583"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p float',@p=0.1000000000000000055511151231257827021181583"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": null
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.653",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": null
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.657",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p float',@p=3"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.657",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p float',@p=3"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p real',@p=1.25"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p real',@p=1.25"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p real',@p=0.100000001490116119384765625"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p real',@p=0.100000001490116119384765625"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p date',@p='2026-01-02'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.660",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p date',@p='2026-01-02'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetime',@p='2026-01-02 03:04:05.677'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetime',@p='2026-01-02 03:04:05.677'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetime2(7)',@p='2026-01-02 03:04:05.6781234'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetime2(7)',@p='2026-01-02 03:04:05.6781234'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smalldatetime',@p='2026-01-02 03:04:00'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.663",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p smalldatetime',@p='2026-01-02 03:04:00'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p time(7)',@p='03:04:05.1234567'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p time(7)',@p='03:04:05.1234567'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetimeoffset(7)',@p='2026-01-02 03:04:05.6780000 -05:00'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p datetimeoffset(7)',@p='2026-01-02 03:04:05.6780000 -05:00'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p char(3)',@p='ab '"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.667",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p char(3)',@p='ab '"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varchar(4)',@p='it''s'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varchar(4)',@p='it''s'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varchar(8000)',@p=''"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varchar(8000)',@p=''"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nchar(2)',@p=N'\u6771a'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nchar(2)',@p=N'\u6771a'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nvarchar(3)',@p=N'\u6771''x'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nvarchar(3)',@p=N'\u6771''x'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nvarchar(4000)',@p=N''"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p nvarchar(4000)',@p=N''"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p text',@p='old'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.670",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p text',@p='old'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.673",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p ntext',@p=N'old n'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.673",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p ntext',@p=N'old n'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.673",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p binary(3)',@p=0x010203"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.673",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p binary(3)',@p=0x010203"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varbinary(2)',@p=0x00FF"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varbinary(2)',@p=0x00FF"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varbinary(8000)',@p=0x"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p varbinary(8000)',@p=0x"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p image',@p=0x09"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT DATALENGTH(@p)',N'@p image',@p=0x09"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p uniqueidentifier',@p='01234567-89AB-CDEF-0123-456789ABCDEF'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.677",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p uniqueidentifier',@p='01234567-89AB-CDEF-0123-456789ABCDEF'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p3 xml\r\nset @p3=convert(xml,N'<a b=\"1\">t</a>')\r\nexec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p xml',@p=@p3"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p3 xml\r\nset @p3=convert(xml,N'<a b=\"1\">t</a>')\r\nexec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p xml',@p=@p3"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p sql_variant',@p=5"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p sql_variant',@p=5"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p sql_variant',@p=N'txt'"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NOT NULL',N'@p sql_variant',@p=N'txt'"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 5079"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 5079"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 9077"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.680",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 9077"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 9079"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 9079"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 18079"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "LENGTH 18079"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p bigint',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.683",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p bigint',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p int',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p int',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p bit',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p bit',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p decimal(29,0)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p decimal(29,0)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p money',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p money',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p float',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.687",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p float',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p date',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p date',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetime',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetime',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetime2(7)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetime2(7)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p time(7)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p time(7)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetimeoffset(7)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p datetimeoffset(7)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p varchar(8000)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p varchar(8000)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p nvarchar(4000)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.690",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p nvarchar(4000)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p char(8000)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p char(8000)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p varbinary(8000)',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p varbinary(8000)',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p uniqueidentifier',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p uniqueidentifier',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p xml',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.693",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p xml',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.697",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p sql_variant',@p=NULL"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.697",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT 1 WHERE @p IS NULL',N'@p sql_variant',@p=NULL"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.700",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT @a + @b',N'@a int,@b int',@a=1,@b=2"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.700",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_executesql N'SELECT @a + @b',N'@a int,@b int',@a=1,@b=2"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.703",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p2 int\r\nset @p2=NULL\r\nexec dbo.[p o] @i=5,@o=@p2 output\r\nselect @p2"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.703",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p2 int\r\nset @p2=5\r\nexec dbo.[p o] @i=5,@o=@p2 output\r\nselect @p2"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.707",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p2 int\r\nset @p2=NULL\r\ndeclare @p3 varchar(20)\r\nset @p3='x''y'\r\nexec dbo.[p o] @i=5,@o=@p2 output,@t=@p3 output\r\nselect @p2, @p3"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.707",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p2 int\r\nset @p2=5\r\ndeclare @p3 varchar(20)\r\nset @p3='done'\r\nexec dbo.[p o] @i=5,@o=@p2 output,@t=@p3 output\r\nselect @p2, @p3"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.707",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sys.sp_who "
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.707",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sys.sp_who "
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.717",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p1 int\r\nset @p1=-1\r\nexec sp_prepexec @p1 output,N'@id int',N'SELECT * FROM sys.objects WHERE object_id = @id',@id=1\r\nselect @p1"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.717",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p1 int\r\nset @p1=1\r\nexec sp_prepexec @p1 output,N'@id int',N'SELECT * FROM sys.objects WHERE object_id = @id',@id=1\r\nselect @p1"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.737",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_execute 1,@id=2"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.737",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "exec sp_execute 1,@id=2"
+},
+{
+"EventClass": "11",
+"StartTime": "2026-12-24T01:51:53.777",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p3 dbo.IntList\r\ninsert into @p3 values(1,N'one')\r\ninsert into @p3 values(2,NULL)\r\n\r\nexec sp_executesql N'SELECT COUNT(*) FROM @l',N'@l [dbo].[IntList] READONLY',@l=@p3"
+},
+{
+"EventClass": "10",
+"StartTime": "2026-12-24T01:51:53.777",
+"LoginName": "sa",
+"HostName": "runnervmee2he",
+"ApplicationName": "rpc-test",
+"ServerName": "eda4895b4a71",
+"SPID": "52",
+"TextData": "declare @p3 dbo.IntList\r\ninsert into @p3 values(1,N'one')\r\ninsert into @p3 values(2,NULL)\r\n\r\nexec sp_executesql N'SELECT COUNT(*) FROM @l',N'@l [dbo].[IntList] READONLY',@l=@p3"
+}
+]
