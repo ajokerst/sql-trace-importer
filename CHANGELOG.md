@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.0.1 - 2026-12-24
 
 - A damaged event no longer stops the import with an error. It is kept, its unreadable columns stay empty, and a warning names the event.
 

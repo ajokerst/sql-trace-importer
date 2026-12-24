@@ -2,6 +2,10 @@
 
 Loads SQL Server Profiler and SQL Trace files (`.trc`) into a SQL Server or Azure SQL table, or into a CSV file. It reads the file format itself, so the computer needs no SQL Server, no Profiler and no admin rights. That helps when all you have is a trace file, or when the target is Azure SQL Database, which cannot open `.trc` files.
 
+![The window after importing a trace into a CSV file](docs/screenshots/window.png)
+
+*The trace is the one from the tests.*
+
 ## Requirements
 
 - Windows with Windows PowerShell 5.1 (part of Windows). The command line also works in PowerShell 7 on Windows and Linux; the window needs Windows.
